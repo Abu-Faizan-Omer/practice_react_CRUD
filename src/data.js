@@ -1,0 +1,7 @@
+const data = [
+  { id: 1, name: 'Rahul ', email: 'rahul@gmail.com' },
+  { id: 2, name: 'Priya ', email: 'priya@gmail.com' },
+  { id: 3, name: 'Aman ', email: 'aman@gmail.com' }
+];
+
+export default data;
